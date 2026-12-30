@@ -1,0 +1,36 @@
+studyflow/
+│
+├── public/
+│
+├── src/
+│   │
+│   ├── assets/
+│   │
+│   ├── components/
+│   │   ├── layout/
+│   │   │   └── HeaderBar.tsx
+│   │   │
+│   │   ├── sessions/
+│   │   │   ├── SessionForm.tsx
+│   │   │   ├── SessionList.tsx
+│   │   │   └── SessionItem.tsx
+│   │   │
+│   │   └── filters/
+│   │       └── FilterBar.tsx
+│   │
+│   ├── types/
+│   │   └── session.ts
+│   │
+│   ├── App.tsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.tsx
+│
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── tsconfig.app.json
+├── tsconfig.node.json
+└── vite.config.ts
