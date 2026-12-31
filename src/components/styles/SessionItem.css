@@ -1,0 +1,139 @@
+article {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    padding: 16px;
+    margin: 12px 0 0;
+
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+article:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.07);
+    transform: translateY(-2px);
+}
+
+/* Session icon */
+.Session-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 40px;
+    height: 40px;
+
+    border-radius: 10px;
+
+    color: #2563eb;
+    background-color: #eff6ff;
+
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.Session-icon.done-icon {
+    color: #15803d;
+    background-color: #dcfce7;
+}
+
+/* Session title */
+.session-title {
+    flex: 1;
+    margin: 0;
+
+    color: #1e293b;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.session-title-completed {
+    flex: 1;
+    margin: 0;
+
+    color: #94a3b8;
+    font-size: 15px;
+    font-weight: 500;
+
+    text-decoration: line-through;
+}
+
+/* Status badge */
+.status-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-badge.pending {
+    color: #b45309;
+    background-color: #fef3c7;
+}
+
+.status-badge.done {
+    color: #15803d;
+    background-color: #dcfce7;
+}
+
+/* Toggle button */
+.toggle-button {
+    padding: 9px 14px;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+}
+
+.toggle-button.marked-done {
+    color: #ffffff;
+    background-color: #2563eb;
+}
+
+.toggle-button.marked-done:hover {
+    background-color: #1d4ed8;
+}
+
+.toggle-button.marked-pending {
+    color: #b45309;
+    background-color: #fef3c7;
+}
+
+.toggle-button.marked-pending:hover {
+    background-color: #fde68a;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    article {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .session-title,
+    .session-title-completed {
+        flex: 1;
+        min-width: 120px;
+    }
+
+    .status-badge {
+        margin-left: auto;
+    }
+
+    .toggle-button {
+        width: 100%;
+    }
+}

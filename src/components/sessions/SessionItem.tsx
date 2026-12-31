@@ -1,4 +1,5 @@
 import type { Session } from "../../types/session";
+import '../styles/SessionItem.css'
 
 interface SessionItemProps {
   session : Session,

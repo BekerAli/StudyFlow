@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
 
+import '../styles/SessionBox.css'
+
 interface SessionBoxProps {
     children : ReactNode
 }

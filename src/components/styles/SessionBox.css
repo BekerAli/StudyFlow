@@ -1,0 +1,49 @@
+section {
+    margin: 20px 0 0;
+    padding: 22px;
+
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin: 0 0 20px;
+
+    color: #1e293b;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+section h2 span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 34px;
+
+    border-radius: 8px;
+
+    color: #2563eb;
+    background-color: #eff6ff;
+
+    font-size: 20px;
+}
+
+@media (max-width: 600px) {
+    section {
+        padding: 16px;
+    }
+
+    section h2 {
+        font-size: 18px;
+        margin-bottom: 16px;
+    }
+}

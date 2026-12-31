@@ -1,0 +1,22 @@
+.sessionList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Empty state */
+.sessionList .emptyMessage {
+    padding: 30px 15px;
+    margin: 10px 0;
+
+    text-align: center;
+
+    color: #64748b;
+    background-color: #f8fafc;
+
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 500;
+}

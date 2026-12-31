@@ -1,4 +1,5 @@
 import type { SessionFilter } from "../../types/session";
+import '../styles/FilterBar.css'
 
 interface FilterBarProps {
     activeFilter : SessionFilter,

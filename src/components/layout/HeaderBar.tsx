@@ -1,3 +1,5 @@
+import '../styles/HeaderBar.css'
+
 interface HeaderBarProps{
     pendingCount : number,
     totalCount : number
@@ -7,12 +9,12 @@ interface HeaderBarProps{
 export default function HeaderBar({pendingCount , totalCount} : HeaderBarProps){
     return (
       <header>
-        <div>
+        <div className='title'>
           <h1>GORP Study Tracker</h1>
           <p>Study Session Tracker</p>
         </div>
 
-        <div>
+        <div className='content'>
           {pendingCount} Pending / {totalCount} Total
         </div>
       </header>

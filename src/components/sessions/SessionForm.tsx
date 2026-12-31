@@ -1,4 +1,5 @@
 import { useState , type FormEvent , type ChangeEvent } from "react";
+import '../styles/SessionForm.css'
 
 interface SessionFormProps {
   onAddSession : (title : string)=> void
@@ -30,7 +31,7 @@ export default function SessionForm( { onAddSession } : SessionFormProps){
     if(errors) setErrors('')
   }
   return (
-    <section>
+    <section className="formContainer">
       <form onSubmit={handleSubmit}>
         <label htmlFor="title-topic">Add a Study Topic</label>
         <input

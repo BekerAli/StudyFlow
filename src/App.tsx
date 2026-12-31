@@ -8,6 +8,8 @@ import FilterBar from "./components/filters/FilterBar";
 
 import type { Session , SessionFilter } from "./types/session";
 
+import './App.css'
+
 export default function App(){
   const [sessions, setSessions] = useState<Session[]>([
     {

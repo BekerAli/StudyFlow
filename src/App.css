@@ -1,3 +1,31 @@
-main{
-    border: 2px solid red;
+/* Global reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page background */
+body {
+    min-height: 100vh;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+/* Main dashboard */
+main {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 100vh;
+
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    main {
+        padding: 16px 12px;
+    }
 }

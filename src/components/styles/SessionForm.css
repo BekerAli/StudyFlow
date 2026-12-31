@@ -1,0 +1,118 @@
+.formContainer {
+    padding: 24px;
+    margin: 16px 0;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.formContainer form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.formContainer label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.formContainer input {
+    width: 100%;
+    max-width: 700px;
+    box-sizing: border-box;
+
+    padding: 12px 14px;
+    font-size: 15px;
+    font-weight: 400;
+
+    color: #1e293b;
+    background-color: #ffffff;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.formContainer input::placeholder {
+    color: #94a3b8;
+}
+
+.formContainer input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.formContainer button {
+    padding: 11px 20px;
+    margin-top: 14px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #2563eb;
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.formContainer button span {
+    font-size: 18px;
+    font-weight: 700;
+    margin-right: 4px;
+}
+
+.formContainer button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.formContainer button:active {
+    transform: translateY(0);
+}
+
+.formContainer p {
+    width: 100%;
+    box-sizing: border-box;
+
+    margin: 14px 0 0;
+    padding: 10px 12px;
+
+    color: #dc2626;
+    background-color: #fef2f2;
+
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.formContainer p span {
+    font-weight: 800;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .formContainer {
+        padding: 16px;
+    }
+
+    .formContainer input {
+        max-width: 100%;
+    }
+
+    .formContainer button {
+        width: 100%;
+    }
+}
